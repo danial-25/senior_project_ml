@@ -7,3 +7,4 @@ chromadb
 numpy
 pydantic
 starlette
+python-multipart
